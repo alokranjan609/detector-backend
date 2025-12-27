@@ -1,0 +1,5 @@
+# don’t commit installed packages
+node_modules/
+
+# don’t commit environment variables
+.env
